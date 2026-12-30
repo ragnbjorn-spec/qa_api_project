@@ -47,8 +47,8 @@ def test_update_post(created_post_id):
     
     response = requests.put(f"{base_url}/posts/{created_post_id}", json=data_put, timeout=10)
     
-    # На jsonplaceholder PUT на несуществующий пост дает 500
-    assert response.status_code in [404, 500]
+#  jsonplaceholder: как мок-сервер  всегда возвращает 200 OK для PUT-запросов, эмулируя успешное обновление, даже без реальной записи в базу данных.
+    assert response.status_code == 200
 
 # --- ТЕСТ НА УДАЛЕНИЕ (DELETE) ---
 def test_delete_post(created_post_id):
