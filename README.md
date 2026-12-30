@@ -23,7 +23,7 @@
 
 ```bash
 pip install pytest requests
-pytest -v -s test_api.py
+pytest -v -s test_api.py ``` 
 
 ## Особенности реализации
 
